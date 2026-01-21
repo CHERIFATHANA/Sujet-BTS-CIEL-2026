@@ -2,7 +2,7 @@ Activité 1 : Segmentation Pédagogique et Règle de sécurité
  
 
 Contexte professionnel : 
-L'entreprise « Adatum » déploie une nouvelle infrastructure réseau basée sur la solution Full Stack Omada de TP-Link. En tant que technicien, vous devez initialiser le système, segmenter les flux et mettre en place des politiques de cybersécurité pour les employés, les stagiaires et les techniciens nomades.
+L'entreprise « LITOS » déploie une nouvelle infrastructure réseau basée sur la solution Full Stack Omada de TP-Link. En tant que technicien, vous devez initialiser le système, segmenter les flux et mettre en place des politiques de cybersécurité pour les employés, les stagiaires et les techniciens nomades.
 Matériel mis à votre disposition :
 •	1 Routeur/Passerelle ER7206.
 •	1 Commutateur PoE SG2008P.
